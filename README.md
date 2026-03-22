@@ -13,7 +13,7 @@ Both models are served through a Flask web interface with a live canvas drawing 
 
 ## Demo Video
 
-📹 [Watch the demo](YOUR_GOOGLE_DRIVE_LINK_HERE)
+📹 [Watch the demo](https://drive.google.com/file/d/1PxAi0NUAKFEbI_mbhsMIwHf3AivOljuy/view?usp=sharing)
 
 ---
 
