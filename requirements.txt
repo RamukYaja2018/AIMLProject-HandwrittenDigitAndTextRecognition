@@ -1,0 +1,24 @@
+# Core ML — TF 2.18 is the minimum that supports Python 3.12
+tensorflow==2.18.0
+
+# Computer Vision — headless for Linux servers (no GUI/display needed)
+opencv-python-headless==4.10.0.84
+
+# Web Framework
+flask==3.0.0
+Werkzeug==3.0.1
+
+# Numerical / Scientific
+numpy==2.0.2
+matplotlib==3.9.4
+scikit-learn==1.6.1
+seaborn==0.13.2
+
+# Image I/O
+Pillow==11.1.0
+
+# Edit distance (CER/WER computation)
+editdistance==0.8.1
+
+# Testing
+pytest==8.3.5

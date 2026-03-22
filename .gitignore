@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Dataset — do not commit IAM files
+data/
+
+# Trained models — optional, they are large
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Kaggle zip
+*.zip
+
+# OS files
+.DS_Store
+
+# Test images
+test_images/
